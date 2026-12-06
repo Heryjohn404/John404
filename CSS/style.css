@@ -9,6 +9,14 @@
     margin: 0 auto;
     padding: 25px 20px;
 }
+.fa-solid, .fas{
+    font-family: "Font Awesome 6 Free" !important;
+    font-weight: 900;
+}
+.fa-brands, .fab{
+    font-family: "Font Awesome 6 Brands" !important;
+    font-weight: 400;
+}
 /* =============================================================================================================================================
 ================================================================================================================================================
                                 SECTION I
@@ -287,25 +295,63 @@ footer{
 }
 @media (max-width:768px){
     #sect1, .sect4, footer{
-        flex-direction: column;
+        padding: 16px 12px;
+    }
+    #sect1{
+        flex-direction: row;
+        flex-wrap: nowrap;
         align-items: center;
-        text-align: center;
+        gap: 12px;
     }
     .moi{
-        flex-direction: column;
+        flex-direction: row;
         align-items: center;
+        gap: 12px;
+        min-width: 0;
     }
-    .sect2{
-        grid-template-columns: 1fr;
+    .desc p:first-of-type{
+      font-size: 0.95rem;
+    }
+    .desc p:last-of-type{
+        font-size: 0.72rem;
+    }
+    .icon{
+        font-size: 0.75rem;
+        gap: 6px;
+    }
+    .img img{
+        width: 65px;
+        height: 65px;
+    }
+    .secct2{
+        display: flex;
+        flex-direction: row;
+        overflow: auto;
+        gap: 14px;
+        padding-bottom: 10px;
+        scroll-snap-type: x mandatory;
     }
     .taxi, .figma, .voyage{
-        flex-direction: column;
+        flex: 0 0 82%;
+        flex-direction: row;
+        scroll-snap-align: start;
+        padding: 14px;
     }
-    .image img{
-        width: 100%;
-        height: 100%;
+    .sect4{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .premier, .deux, .troi{
+        font-size: 0.72rem;
+        padding: 4px 10px;
     }
     footer{
-        text-align: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        font-size: 0.72rem;
+        gap: 10px;
     }
 }
