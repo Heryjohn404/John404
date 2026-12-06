@@ -286,5 +286,26 @@ footer{
     color: #64748b;
 }
 @media (max-width:768px){
-    nav{flex-direction: column;}
+    #sect1, .sect4, footer{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .moi{
+        flex-direction: column;
+        align-items: center;
+    }
+    .sect2{
+        grid-template-columns: 1fr;
+    }
+    .taxi, .figma, .voyage{
+        flex-direction: column;
+    }
+    .image img{
+        width: 100%;
+        height: 100%;
+    }
+    footer{
+        text-align: center;
+    }
 }
